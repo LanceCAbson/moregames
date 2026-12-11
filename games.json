@@ -1,7 +1,27 @@
 {
-  "version": 17,
+  "version": 18,
   "_note": "Cross-promo weighting updated 18 Aug 2026: golfballfinder, golfcaddiepro and if are each repeated 3x below (vs 1x for the rest) so MoreGamesBanner's round-robin shows them ~3x as often. This is a data-only change (no app rebuild needed) per Lance's request to redirect distribution toward underdistributed titles. Adjust the repeat count per app to retune.",
   "games": [
+    {
+      "id": "surnamestory",
+      "name": "Surname Story",
+      "tagline": "Your surname has a story",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/ad/49/4bad49b5-da3e-fdfa-609b-b4d95b03256e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.iphonegamesapps.surnamestory",
+      "iosUrl": "https://apps.apple.com/app/id6837458422",
+      "url": "",
+      "bundleIds": ["com.iphonegamesapps.surnamestory"]
+    },
+    {
+      "id": "herekittykitty",
+      "name": "Here Kitty Kitty",
+      "tagline": "Ten hidden cats, every day",
+      "iconUrl": "https://kitty.abdev.co.uk/icon-512.png",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.iphonegamesapps.herekittykitty",
+      "iosUrl": "https://apps.apple.com/app/id6813514866",
+      "url": "",
+      "bundleIds": ["com.iphonegamesapps.herekittykitty"]
+    },
     {
       "id": "zombieblockdefence",
       "name": "Zombie Block Defence",
@@ -21,16 +41,6 @@
       "iosUrl": "https://apps.apple.com/app/id1239102281",
       "url": "",
       "bundleIds": ["com.iphonegamesapps.sleeplikeababy"]
-    },
-    {
-      "id": "herekittykitty",
-      "name": "Here Kitty Kitty",
-      "tagline": "Ten hidden cats, every day",
-      "iconUrl": "https://kitty.abdev.co.uk/icon-512.png",
-      "androidUrl": "https://play.google.com/store/apps/details?id=com.iphonegamesapps.herekittykitty",
-      "iosUrl": "",
-      "url": "",
-      "bundleIds": ["com.iphonegamesapps.herekittykitty"]
     },
     {
       "id": "sugarcubes",
