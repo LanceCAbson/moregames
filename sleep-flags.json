@@ -32,6 +32,7 @@
     "coach_push": true,
     "coach_langs": "",
     "paywall_variants": "B",
-    "sound_machine_offer": false
+    "sound_machine_offer": false,
+    "sound_machine_offer_v2": true
   }
 }
