@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "_note": "Cross-promo weighting updated 18 Aug 2026: golfballfinder, golfcaddiepro and if are each repeated 3x below (vs 1x for the rest) so MoreGamesBanner's round-robin shows them ~3x as often. This is a data-only change (no app rebuild needed) per Lance's request to redirect distribution toward underdistributed titles. Adjust the repeat count per app to retune.",
   "games": [
     {
@@ -31,6 +31,26 @@
       "iosUrl": "https://apps.apple.com/app/id6828038064",
       "url": "",
       "bundleIds": ["com.iphonegamesapps.zombieblockdefence"]
+    },
+    {
+      "id": "gauge",
+      "name": "Gauge",
+      "tagline": "Stud finder, level & more",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/f3/b3/50f3b346-06b5-b5d1-b738-d5d65c5926f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.iphonegamesapps.gauge",
+      "iosUrl": "https://apps.apple.com/app/id6845235990",
+      "url": "",
+      "bundleIds": ["com.iphonegamesapps.gauge"]
+    },
+    {
+      "id": "pickups",
+      "name": "Pickups",
+      "tagline": "Pick up your phone less",
+      "iconUrl": "https://lancecabson.github.io/moregames/icons/pickups.png",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.iphonegamesapps.pickups",
+      "iosUrl": "",
+      "url": "",
+      "bundleIds": ["com.iphonegamesapps.pickups"]
     },
     {
       "id": "sleeplikeababy",
