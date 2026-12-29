@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pickups: how many times did you pick up your phone?</title>
+<meta name="description" content="Guess how many times you picked up your phone yesterday. Then see the real number. iPhone and Android.">
+<meta property="og:title" content="How many times did you pick up your phone yesterday?">
+<meta property="og:description" content="Guess, then see your real number. Pickups for iPhone and Android.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lancecabson.github.io/moregames/pickups/">
+<meta property="og:image" content="https://lancecabson.github.io/moregames/pickups/preview.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(#ffa01e,#ff7500);font:17px/1.45 -apple-system,system-ui,Roboto,sans-serif;color:#fff;text-align:center}
+main{padding:32px 24px;max-width:440px}
+img{width:88px;height:88px;border-radius:20px}
+h1{font-size:28px;line-height:1.2;margin:20px 0 8px}
+p{margin:0 0 24px}
+a{display:block;margin:12px 0;padding:15px;border-radius:14px;background:#fff;color:#a84300;font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<img src="../icons/pickups.png" alt="Pickups">
+<h1 id="t">How many times did you pick up your phone yesterday?</h1>
+<p id="s">Guess, then see your real number.</p>
+<a id="ios" href="https://apps.apple.com/app/id6845241432">App Store (iPhone)</a>
+<a id="android" href="https://play.google.com/store/apps/details?id=com.iphonegamesapps.pickups&amp;referrer=utm_source%3Dshare">Google Play (Android)</a>
+</main>
+<script>
+var words={
+de:["Wie oft hast du gestern zum Handy gegriffen?","Erst raten, dann die echte Zahl sehen."],
+es:["¿Cuántas veces cogiste el móvil ayer?","Adivina y mira tu número real."],
+fr:["Combien de fois as-tu pris ton téléphone hier ?","Devine, puis découvre ton vrai chiffre."],
+it:["Quante volte hai preso il telefono ieri?","Indovina, poi scopri il numero vero."],
+ja:["昨日、スマホを何回手に取りましたか？","予想してから、本当の回数を見てみましょう。"],
+ko:["어제 휴대폰을 몇 번 집어 들었나요?","먼저 맞혀 보고 진짜 숫자를 확인하세요."],
+pt:["Quantas vezes você pegou o celular ontem?","Dê um palpite e veja o número real."],
+zh:["昨天你拿起了多少次手机？","先猜一猜，再看真实数字。"]};
+var l=(navigator.language||"en").slice(0,2).toLowerCase();
+if(words[l]){document.documentElement.lang=l;t.textContent=words[l][0];s.textContent=words[l][1]}
+var ua=navigator.userAgent;
+if(/iPhone|iPad|iPod/.test(ua))location.replace(document.getElementById("ios").href);
+else if(/Android/.test(ua))location.replace(document.getElementById("android").href);
+</script>
+</body>
+</html>
